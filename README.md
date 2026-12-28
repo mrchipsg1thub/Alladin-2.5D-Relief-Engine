@@ -79,7 +79,7 @@ No. The beta uses neither.
 To download the program's parts and the AI, and when you send a report.
 
 **Which AI does it use?**
-Free AI models that run on your PC. The Model Manager shows the name and license of each one before you install it.
+Free AI models that run on your PC. They are listed under [Credits](#credits), and the Model Manager shows the license of each one before you install it.
 
 **It says the AI engine stopped or crashed. What do I do?**
 Install the newest version first. If it still happens, click **Report this problem** on the error message.
@@ -87,3 +87,15 @@ Install the newest version first. If it still happens, click **Report this probl
 **Is it open source?**
 No. The program is free to try during the beta, but the source code isn't published. Please don't repost, sell or modify the installer. Share the link to this page instead.
 
+## Credits
+
+This program uses open-source software and AI models made by other people, under their own licenses. Thank you to all of them.
+
+- **Depth and picture AI:** Depth Anything V2 Small, U2-Net, Real-ESRGAN
+- **Picture scanning AI:** Qwen3-VL and Qwen2.5-VL, run with llama.cpp
+- **Drawing AI:** Stable Diffusion 1.5 and SDXL with ControlNet, FLUX.2 klein 4B, Z-Image Turbo, run with stable-diffusion.cpp
+- **Program parts:** Python, PySide6 (Qt), pyqtgraph, PyOpenGL, NumPy, trimesh, Pillow, ONNX Runtime, NSIS
+
+The full list, with authors, sources and licenses, is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The program's own code was written with the help of AI coding tools.
