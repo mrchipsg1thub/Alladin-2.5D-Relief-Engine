@@ -1,6 +1,7 @@
 # Aladdin 2.5D Relief Engine Beta
 
 **Turn a picture into a detailed 3D relief for your CNC, on your own PC.**
+Free beta for Windows. This page is for downloads only. The source code is not published.
 
 ![A painting on the left and the relief made from it on the right](relief_example.png)
 
